@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lango! — Clases de idiomas</title>
+  <meta name="description" content="Lango! - Clases de inglés creativas y vibrantes" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --accent:#ff6b6b;
+      --accent-2:#5b9cff;
+      --text:#0f1724;
+      --muted:#52606d;
+      --shadow: 0 6px 20px rgba(16,24,40,0.08);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, sans-serif;
+      background:linear-gradient(180deg, var(--bg), #eef6ff 80%);
+      color:var(--text);
+      line-height:1.4;
+    }
+    header{
+      position:sticky; top:0; z-index:40;
+      backdrop-filter: blur(6px);
+      background: rgba(255,255,255,0.6);
+      border-bottom:1px solid rgba(15,23,36,0.04);
+    }
+    .container{max-width:1100px; margin:0 auto; padding:1rem;}
+    nav{
+      display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    }
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .brand img{height:40px;}
+    .nav-links{display:flex;gap:.75rem; align-items:center}
+    .nav-links a{color:var(--muted); text-decoration:none; font-weight:600}
+    .btn{
+      display:inline-flex; align-items:center; gap:.6rem; padding:.6rem .85rem; border-radius:12px; font-weight:700; cursor:pointer; text-decoration:none; border:0;
+      background:var(--accent); color:white; box-shadow: var(--shadow);
+    }
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:2rem; align-items:center; padding:3.25rem 0}
+    .hero-left h1{font-family:Montserrat, sans-serif; font-size:2.05rem; margin:0 0 .6rem}
+    .lead{color:var(--muted); margin-bottom:1rem}
+    .services{display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin:2rem 0}
+    .service-card{background:var(--card); border-radius:14px; padding:1.25rem; box-shadow:var(--shadow)}
+    .contact{display:grid; grid-template-columns:1fr 1fr; gap:1rem; align-items:start; margin-bottom:3rem}
+    form{background:var(--card); border-radius:14px; padding:1rem; box-shadow:var(--shadow)}
+    label{display:block; font-size:.9rem; color:var(--muted); margin-bottom:.35rem}
+    input,textarea{width:100%; padding:.6rem .75rem; border-radius:10px; border:1px solid rgba(15,23,36,0.06); margin-bottom:.9rem; font-size:1rem}
+    textarea{min-height:140px; resize:vertical}
+    footer{padding:2rem 0; color:var(--muted)}
+    .yt-fab{position:fixed; right:20px; bottom:20px; background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:white; padding:.7rem .9rem; border-radius:999px; display:flex; align-items:center; gap:.6rem; box-shadow:0 8px 28px rgba(17,24,39,0.15); text-decoration:none; font-weight:700}
+    @media (max-width:980px){.hero{grid-template-columns:1fr}.contact{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <img src="logo.png" alt="Logo Lango">
+          <div style="font-weight:600">Clases de idiomas</div>
+        </div>
+        <div class="nav-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#contacto">Contacto</a>
+          <a class="btn" href="#contacto">Inscribirme</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="hero">
+      <div class="hero-left">
+        <h1>Aprende idiomas con confianza y creatividad</h1>
+        <p class="lead">Clases dinámicas y personalizadas para todas las edades. En Lango! combinamos lo mejor de la pedagogía comunicativa con materiales visuales, canciones y práctica real.</p>
+        <a class="btn" href="#contacto">Reserva una clase</a>
+      </div>
+      <aside>
+        <img src="logo.png" alt="Logo Lango" style="max-width:100%; border-radius:12px;">
+      </aside>
+    </section>
+
+    <section id="servicios">
+      <h2 style="font-family:Montserrat, sans-serif">Servicios</h2>
+      <div class="services">
+        <article class="service-card">
+          <h4>Clases individuales</h4>
+          <p style="color:var(--muted)">Atención 1 a 1, programa personalizado según tus metas.</p>
+        </article>
+
+        <article class="service-card">
+          <h4>Clases grupales</h4>
+          <p style="color:var(--muted)">Grupos pequeños con dinámicas comunicativas y refuerzo audiovisual.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+  <div class="container">
+    <h2>Sobre mí</h2>
+    <p>¡Hola! Soy <strong>Miss Barbara</strong>, aunque algunos me conocen como <strong>Miss Barby</strong>. 🌸  
+    Fundé <strong>Lango!</strong> con la ilusión de crear un espacio donde aprender idiomas sea divertido, práctico y lleno de creatividad.  
+    Me apasiona enseñar y acompañar a cada estudiante en su proceso, buscando que tengan confianza para expresarse y disfrutar el aprendizaje.</p>
+    <p>En <strong>Lango!</strong> encontrarás clases dinámicas, adaptadas a tus necesidades y con un enfoque moderno que mezcla recursos visuales, juegos y práctica real del idioma.</p>
+  </div>
+</section>
+
+    <section id="contacto" style="margin-top:2rem">
+      <h2 style="font-family:Montserrat, sans-serif">Contacto</h2>
+      <div class="contact">
+        <form action="mailto:lango.classes@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" placeholder="Tu nombre" required>
+
+          <label for="email">Correo</label>
+          <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" placeholder="¿En qué te puedo ayudar?" required></textarea>
+
+          <button class="btn" type="submit">Enviar mensaje</button>
+        </form>
+
+        <div style="padding:1rem; background:var(--card); border-radius:14px; box-shadow:var(--shadow)">
+          <h4>Información</h4>
+          <p style="margin:.4rem 0"><strong>Email:</strong> lango.classes@gmail.com</p>
+          <div style="margin-top:1rem">
+            <a class="btn" href="mailto:lango.classes@gmail.com">Escríbeme</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="margin-top:3rem; display:flex; justify-content:space-between; align-items:center">
+      <div>
+        <strong>Lango!</strong> — Clases de idiomas
+        <div style="color:var(--muted); font-size:.9rem">© <span id="year"></span> Lango! Todos los derechos reservados</div>
+      </div>
+      <div style="color:var(--muted); font-size:.95rem">Hecho con ♥ para el aprendizaje</div>
+    </footer>
+  </main>
+
+  <a class="yt-fab" href="https://www.youtube.com/@ImperioGamer96" target="_blank" rel="noopener noreferrer">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M5 3.87C5 3.36 5.41 2.95 5.92 2.95h12.16c.51 0 .92.41.92.92v13.16c0 .51-.41.92-.92.92H5.92A.92.92 0 0 1 5 17.99V3.87zM10 8v8l6-4-6-4z" fill="white"/>
+    </svg>
+    Canal YouTube
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
